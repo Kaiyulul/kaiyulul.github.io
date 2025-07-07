@@ -57,9 +57,9 @@ export default function Home() {
     <div className={`${dmsans.className} mx-auto min-h-screen max-w-80 sm:max-w-3xl xl:max-w-screen-xl p-4 text-opacity-70 text-white`}>
       <div className="text-xs text-center font-bold text-stone-200 text-opacity-100 animate-fadeIn opacity-0 [--fadeIn-delay:1400ms]">
         Currently available for freelance. 
-        <span class="ml-2 relative inline-block h-3 w-3">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime-400 opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-3 w-3 bg-lime-300"></span>
+        <span className="ml-2 relative inline-block h-3 w-3">
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime-400 opacity-75"></span>
+          <span className="relative inline-flex rounded-full h-3 w-3 bg-lime-300"></span>
         </span>
       </div>
       <div className="grid grid-cols-1 xs:max-w-prose sm:grid-cols-3 sm:max-w-3xl xl:grid-cols-4 gap-2 xl:max-w-screen-xl my-4">
