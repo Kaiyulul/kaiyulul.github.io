@@ -3,7 +3,7 @@ import Me from "@/images/me.jpg"
 // import Navbar from "@/components/navbar";
 // import Landing from "@/components/landing";
 import { DM_Sans } from "@next/font/google";
-import { LinkedIn, Instagram, Github, Mail, Link } from "@/components/svg-icons";
+import { LinkedIn, Instagram, Github, Mail, Link, Nest, PostgreSQL } from "@/components/svg-icons";
 import { JavaScript, Python, HTML, CSS, SQL, Java } from "@/components/svg-icons";
 import { ReactJS, NodeJS, NextJS, Tailwind, Git, Shopify, Liquid } from "@/components/svg-icons";
 
@@ -18,6 +18,16 @@ const dev =[
 ]
 
 const experience = {
+  "UBX": {
+    href: "https://ubx.ph/",
+    title: "Junior Software Engineer",
+    duration: "Jan 2025 - Current",
+    desc: [
+      "Developing a workflow management web app for an enterprise insurance client, using React and Nest.js in a full-stack capacity and as the frontend lead.",
+      "Contributed across the stack ranging from database design and API development to responsive UI implementation, API integration, and frontend logic with a focus on scalable and user-friendly experiences"
+    ],
+    stack: "React / Nest.js"
+  },
   "Blackbough Swim": {
       href: "https://blackboughswim.ph/",
       title: "Web Developer",
@@ -37,19 +47,19 @@ const experience = {
           "Designed and wireframed responsive layouts using Figma, ensuring user-friendly interfaces and optimal user experiences.",
           "Created a custom Shopify theme that integrated unique designs and functionalities tailored to client demands.",
           "Collaborated closely with the client throughout the design and development process, swiftly addressing concerns and incorporating feedback by iterating through designs.",
-          "Currently providing ongoing maintenance and technical support and preparing for future collection releases."
+          // "Currently providing ongoing maintenance and technical support and preparing for future collection releases."
       ],
       stack: "Liquid / JavaScript / HTML / CSS / Figma"
   },
-  "Qairos, Inc.": {
-      title: "All-Around Intern",
-      duration: "June - Sept 2022",
-      desc: [
-          "Assisted in UX/UI research and design using Figma, providing feedback to create meaningful product experiences through a user-centered approach.",
-          "Performed testing of prototypes using Cypress, troubleshooting the products before deployment to ensure full feature functionality."
-      ],
-      stack: "JavaScript / Cypress / Figma"
-  }
+  // "Qairos, Inc.": {
+  //     title: "All-Around Intern",
+  //     duration: "June - Sept 2022",
+  //     desc: [
+  //         "Assisted in UX/UI research and design using Figma, providing feedback to create meaningful product experiences through a user-centered approach.",
+  //         "Performed testing of prototypes using Cypress, troubleshooting the products before deployment to ensure full feature functionality."
+  //     ],
+  //     stack: "JavaScript / Cypress / Figma"
+  // }
 }
 
 export default function Home() {
@@ -57,9 +67,9 @@ export default function Home() {
     <div className={`${dmsans.className} mx-auto min-h-screen max-w-80 sm:max-w-3xl xl:max-w-screen-xl p-4 text-opacity-70 text-white`}>
       <div className="text-xs text-center font-bold text-stone-200 text-opacity-100 animate-fadeIn opacity-0 [--fadeIn-delay:1400ms]">
         Currently available for freelance. 
-        <span class="ml-2 relative inline-block h-3 w-3">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime-400 opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-3 w-3 bg-lime-300"></span>
+        <span className="ml-2 relative inline-block h-3 w-3">
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime-400 opacity-75"></span>
+          <span className="relative inline-flex rounded-full h-3 w-3 bg-lime-300"></span>
         </span>
       </div>
       <div className="grid grid-cols-1 xs:max-w-prose sm:grid-cols-3 sm:max-w-3xl xl:grid-cols-4 gap-2 xl:max-w-screen-xl my-4">
@@ -105,8 +115,8 @@ export default function Home() {
             <HTML color="white"/>
             <CSS color="white"/>
             <Python color="white"/>
-            {/* <SQL color="white"/> */}
-            <Java color="white"/>
+            <PostgreSQL color="white"/>
+            {/* <Java color="white"/> */}
             <Liquid color="white"/>
 
           </div>
@@ -119,7 +129,7 @@ export default function Home() {
             <NodeJS color="white"/>
             <NextJS color="white"/>
             <Tailwind color="white"/>
-            <Git color="white"/>
+            <Nest color="white"/>
             <Shopify color="white"/>
           </div>
         </section>
